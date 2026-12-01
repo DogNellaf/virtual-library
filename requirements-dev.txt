@@ -1,4 +1,4 @@
 -r requirements.txt
-coverage==7.16.2
-playwright==1.63.0
-ruff==0.16.10
+coverage==7.17.5
+playwright==1.65.2
+ruff==0.17.6
